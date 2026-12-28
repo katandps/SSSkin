@@ -18,6 +18,7 @@ local NUMBERS = {
     NUMBER_TIME_MINUTE                   = 25,
     NUMBER_TIME_SECOND                   = 26,
 
+    NUMBER_MAXSCORE                      = 72,
     NUMBER_TOTALNOTES                    = 74,
 
     NUMBER_SCORE                         = 101,
@@ -29,6 +30,10 @@ local NUMBERS = {
     NUMBER_GROOVEGAUGE_AFTERDOT          = 407,
     NUMBER_HIGHSCORE                     = 150,
     NUMBER_DIFF_HIGHSCORE                = 152,
+    NUMBER_TARGET_SCORE                  = 121,
+    NUMBER_TARGET_SCORE_RATE             = 122,
+    NUMBER_TARGET_SCORE_RATE_AFTERDOT    = 123,
+    NUMBER_DIFF_TARGETSCORE              = 153,
     NUMBER_NOWBPM                        = 160,
     NUMBER_HIGHSCORE2                    = 170, -- 更新前のEXSCORE
 

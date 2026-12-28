@@ -11,7 +11,7 @@ local skin = { bga = { "bga" }, destination = {} }
 skin.bga = { id = "bga" }
 
 local x = geometry.bga_area_x
-local y = 680
+local y = 780
 local w = 480
 local h = 270
 

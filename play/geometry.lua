@@ -19,7 +19,7 @@ local INCH_27 = { -- 43インチ比率から1.6倍
     judge_detail_default_y = 352,
 
     score_panel_x = 100,
-    score_panel_y = 400,
+    score_panel_y = 350,
 
     -- rest_panel_x = 100, -- score_panel_xと同じ
     rest_panel_y = 250,
@@ -52,7 +52,7 @@ local INCH_43 = {
     judge_detail_default_y = 220,
 
     score_panel_x = 100,
-    score_panel_y = 400,
+    score_panel_y = 350,
 
     rest_panel_y = 250,
 
@@ -239,8 +239,8 @@ local function build()
 
         score_panel_x = score_panel_x(display, player_side),
         score_panel_y = display.score_panel_y,
-        score_panel_w = 200,
-        score_panel_h = 200,
+        score_panel_w = 250,
+        score_panel_h = 420,
 
         rest_panel_x = score_panel_x(display, player_side),
         rest_panel_y = display.rest_panel_y,
