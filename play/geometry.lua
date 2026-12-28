@@ -24,6 +24,8 @@ local INCH_27 = { -- 43インチ比率から1.6倍
     -- rest_panel_x = 100, -- score_panel_xと同じ
     rest_panel_y = 250,
 
+    option_panel_y = 680,
+
     judge_panel_x = 1400,
     judge_panel_y = 320,
 
@@ -55,6 +57,8 @@ local INCH_43 = {
     score_panel_y = 350,
 
     rest_panel_y = 250,
+
+    option_panel_y = 160,
 
     judge_panel_x = 810,
     judge_panel_y = 320,
@@ -102,6 +106,22 @@ end
 local function score_panel_x(display, player_side)
     if display.SIZE == 27 then
         return 100
+    elseif display.SIZE == 43 then
+        if player_side.SCRATCH == "LEFT" then
+            return 1320
+        elseif player_side.SCRATCH == "RIGHT" then
+            return 100
+        else
+            error("Invalid player side type: " .. serialize_value(player_side))
+        end
+    else
+        error("Invalid display: " .. serialize_value(display))
+    end
+end
+
+local function option_panel_x(display, player_side)
+    if display.SIZE == 27 then
+        return 1650
     elseif display.SIZE == 43 then
         if player_side.SCRATCH == "LEFT" then
             return 1320
@@ -246,6 +266,11 @@ local function build()
         rest_panel_y = display.rest_panel_y,
         rest_panel_w = 200,
         rest_panel_h = 100,
+
+        option_panel_x = option_panel_x(display, player_side),
+        option_panel_y = display.option_panel_y,
+        option_panel_w = 250,
+        option_panel_h = 80,
 
         bga_area_x = bga_area_x(display, player_side),
 
